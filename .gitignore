@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data pribadi & output runtime (simpan struktur folder lewat .gitkeep)
+data/faces/*
+!data/faces/.gitkeep
+
+data/encodings/*
+!data/encodings/.gitkeep
+
+data/attendance/*
+!data/attendance/.gitkeep
